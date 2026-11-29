@@ -1,29 +1,10 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <title>Join Ereteti Dairy Sacco</title>
-</head>
-<body>
-  <header>
-    <h1>Apply for membership</h1>
-    <p>Milk collected twice a day, on three routes out of Ngong.</p>
-  </header>
-
-  <nav>
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="routes.html">Our routes</a></li>
-      <li><a href="contact.html">Contact</a></li>
-      <li><a href="register.html">Join</a></li>
-      <li><a href="deliveries.html">Deliveries</a></li>
-    </ul>
-  </nav>
-
+<?php
+$page_title = 'Apply for membership';
+include 'includes/header.php';
+?>
   <main>
     <p>Any farmer on one of our three routes may join. You need a national ID and a bank account, and you may deliver from the day your membership number is issued.</p>
-    <form action="#" method="post">
+    <form action="process-register.php" method="post">
       <fieldset>
         <legend>Your details</legend>
         <label for="first-name">First name</label>
@@ -61,9 +42,4 @@
     </form>
   </main>
 
-  <footer>
-    <p>Ereteti Dairy Sacco, PO Box 4021, Ngong.</p>
-    <p>Site built by Kephar Kanyua, DBIT Year 1, 2026.</p>
-  </footer>
-</body>
-</html>
+<?php include 'includes/footer.php'; ?>

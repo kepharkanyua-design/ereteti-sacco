@@ -1,26 +1,7 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <title>About us — Ereteti Dairy Sacco</title>
-</head>
-<body>
-  <header>
-    <h1>About Ereteti</h1>
-    <p>Milk collected twice a day, on three routes out of Ngong.</p>
-  </header>
-
-  <nav>
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="routes.html">Our routes</a></li>
-      <li><a href="contact.html">Contact</a></li>
-      <li><a href="register.html">Join</a></li>
-      <li><a href="deliveries.html">Deliveries</a></li>
-    </ul>
-  </nav>
-
+<?php
+$page_title = 'About the sacco';
+include 'includes/header.php';
+?>
   <main>
     <section>
       <h2>A farmer-owned movement built on trust</h2>
@@ -44,9 +25,4 @@
     </section>
   </main>
 
-  <footer>
-    <p>Ereteti Dairy Sacco, PO Box 4021, Ngong.</p>
-    <p>Site built by Kephar Kanyua, DBIT Year 1, 2026.</p>
-  </footer>
-</body>
-</html>
+<?php include 'includes/footer.php'; ?>
